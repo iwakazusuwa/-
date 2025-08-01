@@ -1,0 +1,50 @@
+ Qiita
+
+* 2025/07/31
+	* [【Python×Streamlit】Van Westendorpで“ちょうどいい価格”を可視化してみた（PSM分析 #1）](https://qiita.com/iwakazusuwa/items/b126eccb01f0541adf0c)
+* 2025/07/25
+	* [【Python×Streamlit実装】コンジョイント分析 × ロジットモデルで購買確率を可視化](https://qiita.com/iwakazusuwa/items/1ec89e80f85fa5d359b0)
+* 2025/07/24
+	* [【Excelで実装】コンジョイント分析 × 擬似ロジットで確率計算＆可視化](https://qiita.com/iwakazusuwa/items/212334da5ecc102b939b)
+* 2025/07/23
+	* [【Python×コンジョイント分析】OLS回帰で効用値を推定し、ブランド別に可視化する](https://qiita.com/iwakazusuwa/items/84a9822b16f2ea6c97d0)
+* 2025/07/21
+	* [【Python×実験計画法】水準表から直交表を作成（コンジョイント分析の準備）](https://qiita.com/iwakazusuwa/items/738505cf4fac483db87a)
+* 2025/07/20
+	* [Python「イメージ」と「評価」の関係を回帰分析で可視化【調査×データ分析】](https://qiita.com/iwakazusuwa/items/f916f10f6ceb013e6b5a)
+* 2025/07/18
+	* [Python　LightGBMで多クラス分類＆SHAPで予測を解説](https://qiita.com/iwakazusuwa/items/29df4f811144a42fa662)
+* 2025/07/17
+	* [Python  決定木 vs LightGBM     精度差を徹底比較してみた](https://qiita.com/iwakazusuwa/items/b794a2bcaed031c6ba46)
+* 2025/07/11
+	* [Python  商品と顧客のイメージの関係をコレスポンデンス分析してみる](https://qiita.com/iwakazusuwa/items/1cd838406bc2298fa28d)
+* 2025/07/09
+	* [VBA  指定したフォルダ配下のファイルを書き出してリンク張る](https://qiita.com/iwakazusuwa/items/a6cc6f68dfbcc28d05e8)
+* 2025/07/08
+	* [決定木　Python とRで比較してみた件](https://qiita.com/iwakazusuwa/items/56902cf05c676777237d)
+* 2025/07/06
+	* [Python クラスタリング結果をcsvに出力する](https://qiita.com/iwakazusuwa/items/15951976bf33dcfc5361)
+* 2025/07/06
+	* [Python ヒートマップの上に動線グラフを重ねる](https://qiita.com/iwakazusuwa/items/b88c003e2d8c6666a14d)
+* 2025/07/06
+	* [Python   人流トラジェクトリーデータ (横持）を縦持ちに整形する](https://qiita.com/iwakazusuwa/items/6b14b9f8692b6a25d683)
+* 2025/07/04
+	* [VBA 画像をExcelに貼り付けてURLへリンクします](https://qiita.com/iwakazusuwa/items/de38a31f8378a072a1fe)
+* 2025/07/04
+	* [画像ファイルのXY座標を取得する（1個の場合）](https://qiita.com/iwakazusuwa/items/cdd97b44ef74572e3b8a)
+* 2025/07/04
+	* [Python  画像をスクレイピングしながら画像URL一覧ファイル作成](https://qiita.com/iwakazusuwa/items/3c26336aa19a285e3f07)
+* 2025/07/03
+	* [pythonで複数のCSVファイルを１ファイルに結合して保存する](https://qiita.com/iwakazusuwa/items/ab7b8248a139df1162e4)
+
+リポジトリ作成
+
+* 2025/07/28
+	* [iwakazusuwa/py_tree_LightGBM](https://github.com/iwakazusuwa/py_tree_LightGBM)
+* 2025/07/28
+	* [iwakazusuwa/py_regression](https://github.com/iwakazusuwa/py_regression)
+* 2025/07/25
+	* [iwakazusuwa/UI_sales-probability](https://github.com/iwakazusuwa/UI_sales-probability)
+
+
+[LAPRASポートフォリオはこちらから](https://lapras.com/ "LAPRASポートフォリオはこちらから")
